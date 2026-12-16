@@ -1,0 +1,23 @@
+{
+  "name": "qubeshort-studio",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Open-source local Next.js WebStudio for Qubeshort — runs your local Antigravity, Claude Code, or Codex CLI with Community Brain & Asset Vault.",
+  "scripts": {
+    "dev": "next dev -p 3456",
+    "build": "next build",
+    "start": "next start -p 3456",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.2"
+  }
+}
